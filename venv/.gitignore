@@ -1,0 +1,12 @@
+# Ignore env file
+.env
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Streamlit folder
+.streamlit/
+
+# Ignore virtual environment
+venv/
